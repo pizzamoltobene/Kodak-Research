@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Eastman Kodak Company — Independent Research</title>
+<desc id="desc">Swiss-inspired editorial cover in warm paper, burgundy and amber with a photographic film strip and a grid of research statistics.</desc>
+<defs>
+  <pattern id="perfs" width="46" height="29" patternUnits="userSpaceOnUse"><rect x="7" y="5" width="19" height="13" rx="2" fill="#f7f2e7"/></pattern>
+  <clipPath id="frame"><rect x="876" y="85" width="245" height="259" rx="5"/></clipPath>
+</defs>
+<rect width="1200" height="480" fill="#f7f2e7"/>
+<rect x="0" y="0" width="12" height="480" fill="#c82626"/>
+<path d="M50 73H1150M50 403H1150" fill="none" stroke="#25221f" stroke-width="1"/>
+<g fill="#25221f" font-family="Helvetica, Arial, sans-serif">
+  <text x="52" y="48" font-size="18" font-weight="700" letter-spacing="2.5">REDFORD RESEARCH</text>
+  <text x="1148" y="48" font-size="16" text-anchor="end" letter-spacing="2">EQUITIES / 29 DEC 2026</text>
+  <text x="50" y="154" font-size="22" font-weight="700" letter-spacing="3">NYSE: KODK</text>
+  <text x="46" y="240" font-size="90" font-weight="700" letter-spacing="-5">Eastman</text>
+  <text x="46" y="332" font-size="98" font-weight="700" letter-spacing="-5">Kodak.</text>
+  <text x="51" y="374" font-size="21">From industrial recovery to a test of archival demand</text>
+  <text x="51" y="442" font-size="22" font-weight="700">319</text>
+  <text x="112" y="442" font-size="16">SEC documents</text>
+  <text x="312" y="442" font-size="22" font-weight="700">30</text>
+  <text x="357" y="442" font-size="16">filing types</text>
+  <text x="555" y="442" font-size="22" font-weight="700">28</text>
+  <text x="599" y="442" font-size="16">pages</text>
+  <text x="1148" y="442" font-size="16" text-anchor="end" fill="#7b352a" font-weight="700">INDEPENDENT RESEARCH</text>
+</g>
+<g transform="translate(4 0)">
+  <rect x="803" y="94" width="327" height="274" fill="#242421" rx="5"/>
+  <rect x="809" y="99" width="314" height="29" fill="url(#perfs)"/>
+  <rect x="809" y="334" width="314" height="29" fill="url(#perfs)"/>
+  <rect x="824" y="131" width="149" height="200" fill="#ca2929"/>
+  <rect x="980" y="131" width="129" height="200" fill="#efb928"/>
+  <g stroke="#f7f2e7" stroke-width="1.4" opacity=".76">
+    <path d="M843 162H948M843 188H948M843 214H948M843 240H948M843 266H948M843 292H948"/>
+    <path d="M996 162H1092M996 188H1092M996 214H1092M996 240H1092M996 266H1092M996 292H1092"/>
+  </g>
+  <path d="M839 287L864 248L887 257L912 202L943 177" fill="none" stroke="#f7f2e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1045" cy="231" r="48" fill="#242421"/><circle cx="1045" cy="231" r="32" fill="#f7f2e7"/><circle cx="1045" cy="231" r="11" fill="#c82626"/>
+</g>
+</svg>
